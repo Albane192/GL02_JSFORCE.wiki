@@ -1,0 +1,1 @@
+-> Décrire les principales fonctions du logiciel
