@@ -4,9 +4,6 @@ Suite à la demande de l'Université centrale de la République de Sealand, un o
 # Installation
 Il faut avoir une version de Node.js récente (au moins Node.js 20).
 Pour faire tourner le logiciel, cloner le projet git dans une application comme Visual Studio Code :
-
-***
-
 git clone https://github.com/Albane192/GL02_JSFORCE.git 
 Ensuite, il faut effectuer les commandes les suivantes pour installer des packages : 
 npm install
