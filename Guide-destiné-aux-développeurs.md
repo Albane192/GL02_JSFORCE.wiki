@@ -1,11 +1,14 @@
+A FAIRE : 
 -> Décrire l'organisation du programme
 -> Pistes d'évolution à moyen terme
+
+
 # Organisation du programme
 Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusieurs parties explicitées ci-dessous.
 GL02_JSFORCE
---> Dossier "docs"  \n
-    --> Fichier "testdoc.js"  \n
---> Dossier "node_modules"   \n
+--> Dossier "docs"  
+    --> Fichier "testdoc.js"  
+--> Dossier "node_modules"  
 --> Dossier "src"
     --> Dossier "cli"
         --> Fichier "index.js"
