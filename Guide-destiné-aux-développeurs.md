@@ -1,7 +1,7 @@
 # Organisation du programme
 Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusieurs parties explicitées ci-dessous.  
 ### GL02_JSFORCE/  
-└── #### Dossier "docs"  
+└── Dossier "docs"  
 └────── Fichier "testdoc.js"  
 └── Dossier "node_modules"  
 └── Dossier "src"  
