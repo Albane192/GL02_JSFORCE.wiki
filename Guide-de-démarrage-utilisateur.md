@@ -1,4 +1,3 @@
--> Décrire les principales fonctions du logiciel
 # Présentation du logiciel
 Suite à la demande de l'Université centrale de la République de Sealand, un outil de gestion des salles de cours et de suivi d'occupation de ces salles a été développé.
 
