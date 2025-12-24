@@ -1,2 +1,32 @@
 -> Décrire l'organisation du programme
 -> Pistes d'évolution à moyen terme
+# Organisation du programme
+Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusieurs parties explicitées ci-dessous.
+GL02_JSFORCE
+--> Dossier "docs"
+    --> Fichier "testdoc.js"
+--> Dossier "node_modules"
+--> Dossier "src"
+    --> Dossier "cli"
+        --> Fichier "index.js"
+        --> Fichier "test.js"
+    --> Dossier "core"
+        --> Fichier "commands.js"
+        --> Fichier "cru-quality.js"
+        --> Fichier "cru-queries.js"
+        --> Fichier "scheduler.js"
+    --> Dossier "data"
+        --> Fichier "cours.json"
+        --> Fichier "cru-cours.json"
+        --> Fichier "cru-slots.json"
+        --> Fichier "enseignants.json"
+        --> Fichier "cours.json"
+    --> Dossier "export"
+    --> Dossier "import"
+    --> Dossier "utils"
+    --> Fichier "current-user.txt"
+    --> Fichier "index.js"
+--> Dossier "tests"
+--> Fichier "README.md"
+--> Fichier "package.json"
+--> Fichier "package-lock.json"
