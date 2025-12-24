@@ -3,9 +3,9 @@
 # Organisation du programme
 Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusieurs parties explicitées ci-dessous.
 GL02_JSFORCE
---> Dossier "docs"
-    --> Fichier "testdoc.js"
---> Dossier "node_modules"
+--> Dossier "docs"  \n
+    --> Fichier "testdoc.js"  \n
+--> Dossier "node_modules"   \n
 --> Dossier "src"
     --> Dossier "cli"
         --> Fichier "index.js"
@@ -20,13 +20,28 @@ GL02_JSFORCE
         --> Fichier "cru-cours.json"
         --> Fichier "cru-slots.json"
         --> Fichier "enseignants.json"
-        --> Fichier "cours.json"
+        --> Fichier "groupes.json"
+        --> Fichier "reservations.json"
+        --> Fichier "salles.json"
+        --> Fichier "users.json"
     --> Dossier "export"
+        --> Fichier "cru-ical.js"
+        --> Fichier "cru.js"
+        --> Fichier "ical.js"
+        --> Fichier "test.js"
     --> Dossier "import"
+        --> Fichier "cru-official.js"
     --> Dossier "utils"
+        --> Fichier "datetime.js"
+        --> Fichier "storage.js"
+        --> Fichier "users.js"
     --> Fichier "current-user.txt"
     --> Fichier "index.js"
 --> Dossier "tests"
---> Fichier "README.md"
+    --> Fichier "cru-quality.test.js"
+    --> Fichier "datetime.test.js"
+    --> Fichier "user.test.js"
+--> Fichier "edt.cru"
 --> Fichier "package.json"
 --> Fichier "package-lock.json"
+--> Fichier "README.md"
