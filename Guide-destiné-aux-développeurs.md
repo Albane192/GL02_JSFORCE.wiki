@@ -44,12 +44,12 @@ Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusi
 └── Fichier "package-lock.json"  (version fixe des dépendances)  
 └── Fichier "README.md"  (documentation générale)  
 
-# Pistes d'évolution à moyen terme
-Ce logiciel a pour objectif d'être mis en place à l'Université centrale de la République de Sealand. L'équipe en charge de l'évolution et de la maintenance du logiciel rédige ainsi ce guide pour permettre aux futurs développeurs de reprendre le travail de manière efficace et compréhensible pour assurer la pérennité du projet.
-1 - Maintenance 
-Les futurs développeurs devront rester alertes quant aux éventuelles modifications à faire (par exemple à la rentrée, avec l'ajout ou la suppression d'un cours et l'arrivée de nouveaux utilisateurs à enregistrer dans le système).
-2 - Evolutions fonctionnelles
-Actuellement, l'accès au logiciel se fait grâce à une interface de ligne de commande, mais une interface web serait plus pratique pour gérer davantage de données de manière plus visuelle.
-3 - Sécurité
-Actuellement, aucun système de sécurité n'a été mis en place, hormis le fait d'authentifier l'utilisateur. Le mot de passe est cependant renseignée directement dans le code de l'application. Pour améliorer cette sécurité, il serait pertinent de développer un système plus sûr.
+# Pistes d'évolution à moyen terme  
+Ce logiciel a pour objectif d'être mis en place à l'Université centrale de la République de Sealand. L'équipe en charge de l'évolution et de la maintenance du logiciel rédige ainsi ce guide pour permettre aux futurs développeurs de reprendre le travail de manière efficace et compréhensible pour assurer la pérennité du projet.  
+1 - Maintenance   
+Les futurs développeurs devront rester alertes quant aux éventuelles modifications à faire (par exemple à la rentrée, avec l'ajout ou la suppression d'un cours et l'arrivée de nouveaux utilisateurs à enregistrer dans le système).  
+2 - Evolutions fonctionnelles  
+Actuellement, l'accès au logiciel se fait grâce à une interface de ligne de commande, mais une interface web serait plus pratique pour gérer davantage de données de manière plus visuelle.  
+3 - Sécurité  
+Actuellement, aucun système de sécurité n'a été mis en place, hormis le fait d'authentifier l'utilisateur. Le mot de passe est cependant renseignée directement dans le code de l'application. Pour améliorer cette sécurité, il serait pertinent de développer un système plus sûr.  
 
