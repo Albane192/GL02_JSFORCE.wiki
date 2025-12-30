@@ -23,7 +23,9 @@ Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre ad
 `sru login <id> <mdp>`
 
 ## Consulter des informations
+Le logiciel permet la consultation de la liste des salles :<br>
 `sru list salles`<br>
+Le logiciel permet la consultation de la liste des réservations :<br>
 `sru list reservations`<br>
 Le logiciel permet la consultation d’informations pour un cours en particulier (SPEC_2):<br>
 `sru cours-info <idCours>`<br>
@@ -37,7 +39,8 @@ Le logiciel permet l'affichage des salles libres selon un créneau et la capacit
 ## Réserver une salle
 Le logiciel permet la réservation de salles sur un créneau (SPEC_5):<br>
 `sru reserve <salle> <start> <end> --prof X --groupe Y --cours Z`<br>
-`sru delete reservation <id>` (seulement si l'utilisateur est admin)<br>
+Le logiciel permet la suppression d'une réservation (seulement si l'utilisateur est admin):<br>
+`sru delete reservation <id>` <br>
 
 ## Statistiques et visualisation 
 Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil (SPEC_6):<br>
