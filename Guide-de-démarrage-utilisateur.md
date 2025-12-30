@@ -18,27 +18,35 @@ En plus, un enseignant peut réserver ou changer de salle pour un cours qu'il en
 Aussi, un administrateur peut supprimer des réservations de salles et accéder à des statistiques visuelles du taux d'occupation des salles sur une période donnée.
 
 # Utilisation
-## Se connecter
-Ecrire les commandes suivantes dans le terminal : 
+## Se connecter 
+Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe (SPEC_1):
 sru login <id> <mdp>
 
 ## Consulter des informations
 sru list salles
 sru list reservations
+Le logiciel permet la consultation d’informations pour une salle en particulier (SPEC_3):
 sru salle-info <salle> <start> <end>
+Le logiciel permet la consultation d’informations pour un cours en particulier (SPEC_2):
 sru cours-info <idCours>
 
 ## Réserver une salle
+Le logiciel permet la réservation de salles sur un créneau (SPEC_5):
 sru reserve <salle> <start> <end> --prof X --groupe Y --cours Z
 sru delete reservation <id> (seulement si l'utilisateur est admin)
 
 ## Recherche de salles libres
+Le logiciel permet l'affichage des salles libres selon un créneau et la capacité (SPEC_4):
 sru find-salle <capacité> <start> <end>
 
-## Statistiques sur le taux d'occupation des salles
-sru stats-occupation <start> <end> (seulement si l'utilisateur est admin)
+## Statistiques et visualisation 
+Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil (SPEC_6):
+
+Le logiciel permet la visualisation synthétique du taux d’occupation des salles (seulement si l'utilisateur est admin) (SPEC_7):
+sru stats-occupation <start> <end> 
 
 ## Commandes CRU
+Le logiciel permet l'export et l'intégration de l’emploi du temps (SPEC_8) :
 sru import cru <file> (seulement si l'utilisateur est admin)
 sru cru-cours-info <UV>
 sru cru-salle-info <salle>
