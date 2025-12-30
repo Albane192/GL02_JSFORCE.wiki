@@ -19,38 +19,38 @@ Aussi, un administrateur peut supprimer des réservations de salles et accéder 
 
 # Utilisation
 ## Se connecter 
-Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe (SPEC_1):
-_sru login <id> <mdp>_
+Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe (SPEC_1):<br>
+`sru login <id> <mdp>`
 
 ## Consulter des informations
-sru list salles
-sru list reservations
-Le logiciel permet la consultation d’informations pour une salle en particulier (SPEC_3):
-sru salle-info <salle> <start> <end>
-Le logiciel permet la consultation d’informations pour un cours en particulier (SPEC_2):
-sru cours-info <idCours>
-
-## Réserver une salle
-Le logiciel permet la réservation de salles sur un créneau (SPEC_5):
-sru reserve <salle> <start> <end> --prof X --groupe Y --cours Z
-sru delete reservation <id> (seulement si l'utilisateur est admin)
+`sru list salles`<br>
+`sru list reservations`<br>
+Le logiciel permet la consultation d’informations pour un cours en particulier (SPEC_2):<br>
+`sru cours-info <idCours>`<br>
+Le logiciel permet la consultation d’informations pour une salle en particulier (SPEC_3):<br>
+`sru salle-info <salle> <start> <end>`<br>
 
 ## Recherche de salles libres
-Le logiciel permet l'affichage des salles libres selon un créneau et la capacité (SPEC_4):
-sru find-salle <capacité> <start> <end>
+Le logiciel permet l'affichage des salles libres selon un créneau et la capacité (SPEC_4):<br>
+`sru find-salle <capacité> <start> <end>`<br>
+
+## Réserver une salle
+Le logiciel permet la réservation de salles sur un créneau (SPEC_5):<br>
+`sru reserve <salle> <start> <end> --prof X --groupe Y --cours Z`<br>
+`sru delete reservation <id>` (seulement si l'utilisateur est admin)<br>
 
 ## Statistiques et visualisation 
-Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil (SPEC_6):
-
-Le logiciel permet la visualisation synthétique du taux d’occupation des salles (seulement si l'utilisateur est admin) (SPEC_7):
-sru stats-occupation <start> <end> 
+Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil (SPEC_6):<br>
+<br>
+Le logiciel permet la visualisation synthétique du taux d’occupation des salles (seulement si l'utilisateur est admin) (SPEC_7):<br>
+`sru stats-occupation <start> <end>` <br>
 
 ## Commandes CRU
-Le logiciel permet l'export et l'intégration de l’emploi du temps (SPEC_8) :
-sru import cru <file> (seulement si l'utilisateur est admin)
-sru cru-cours-info <UV>
-sru cru-salle-info <salle>
-sru cru-export-ical <UV> <d1> <d2> [ics]
-sru cru-check-conflicts (seulement si l'utilisateur est admin)
+Le logiciel permet l'export et l'intégration de l’emploi du temps (SPEC_8) :<br>
+`sru import cru <file>` (seulement si l'utilisateur est admin)<br>
+`sru cru-cours-info <UV>`<br>
+`sru cru-salle-info <salle>`<br>
+`sru cru-export-ical <UV> <d1> <d2>` [ics]<br>
+`sru cru-check-conflicts` (seulement si l'utilisateur est admin)<br>
 
 
