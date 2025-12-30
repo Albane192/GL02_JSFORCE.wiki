@@ -20,7 +20,7 @@ Aussi, un administrateur peut supprimer des réservations de salles et accéder 
 # Utilisation
 ## Se connecter 
 Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe (SPEC_1):
-sru login <id> <mdp>
+_sru login <id> <mdp>_
 
 ## Consulter des informations
 sru list salles
