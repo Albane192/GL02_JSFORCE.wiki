@@ -44,6 +44,7 @@ Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusi
 └── Fichier "package-lock.json"  (version fixe des dépendances)  
 └── Fichier "README.md"  (documentation générale)  
 
+#Commandes (spécifications)
 ## Se connecter 
 SPEC_1 : Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe :<br>
 `sru login <id> <mdp>`
