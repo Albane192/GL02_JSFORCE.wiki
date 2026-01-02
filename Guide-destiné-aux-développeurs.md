@@ -71,7 +71,7 @@ Le logiciel permet la suppression d'une réservation (seulement si l'utilisateur
 
 ## Statistiques et visualisation 
 SPEC_6 : Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil :<br>
-<br>
+`sru stats-capacite`<br>
 SPEC_7 : Le logiciel permet la visualisation synthétique du taux d’occupation des salles (seulement si l'utilisateur est admin) :<br>
 `sru stats-occupation <start> <end>` <br>
 
