@@ -44,6 +44,45 @@ Le programme est contenu dans le dossier GL02_JSFORCE. Ce dossier comporte plusi
 └── Fichier "package-lock.json"  (version fixe des dépendances)  
 └── Fichier "README.md"  (documentation générale)  
 
+## Se connecter 
+SPEC_1 : Le logiciel permet de se connecter en tant qu'étudiant, enseignant ou membre administratif avec un mot de passe :<br>
+`sru login <id> <mdp>`
+
+## Consulter des informations
+Le logiciel permet la consultation de la liste des salles :<br>
+`sru list salles`<br>
+Le logiciel permet la consultation de la liste des réservations :<br>
+`sru list reservations`<br>
+SPEC_2 : Le logiciel permet la consultation d’informations pour un cours en particulier :<br>
+`sru cours-info <idCours>`<br>
+SPEC_3 : Le logiciel permet la consultation d’informations pour une salle en particulier :<br>
+`sru salle-info <salle> <start> <end>`<br>
+
+## Recherche de salles libres
+SPEC_4 : Le logiciel permet l'affichage des salles libres selon un créneau et la capacité :<br>
+`sru find-salle <capacité> <start> <end>`<br>
+
+## Réserver une salle
+SPEC_5 : Le logiciel permet la réservation de salles sur un créneau :<br>
+`sru reserve <salle> <start> <end> --prof X --groupe Y --cours Z`<br>
+Le logiciel permet la suppression d'une réservation (seulement si l'utilisateur est admin):<br>
+`sru delete reservation <id>` <br>
+
+## Statistiques et visualisation 
+SPEC_6 : Le logiciel permet la visualisation d'un classement des salles par capacité d’accueil :<br>
+<br>
+SPEC_7 : Le logiciel permet la visualisation synthétique du taux d’occupation des salles (seulement si l'utilisateur est admin) :<br>
+`sru stats-occupation <start> <end>` <br>
+
+## Commandes CRU
+SPEC_8 : Le logiciel permet l'export et l'intégration de l’emploi du temps :<br>
+`sru import cru <file>` (seulement si l'utilisateur est admin)<br>
+`sru cru-cours-info <UV>`<br>
+`sru cru-salle-info <salle>`<br>
+`sru cru-export-ical <UV> <d1> <d2>` [ics]<br>
+`sru cru-check-conflicts` (seulement si l'utilisateur est admin)<br>
+
+
 # Pistes d'évolution à moyen terme  
 Ce logiciel a pour objectif d'être mis en place à l'Université centrale de la République de Sealand. L'équipe en charge de l'évolution et de la maintenance du logiciel rédige ainsi ce guide pour permettre aux futurs développeurs de reprendre le travail de manière efficace et compréhensible pour assurer la pérennité du projet.  
 ### Maintenance   
